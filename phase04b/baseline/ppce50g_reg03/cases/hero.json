@@ -1,0 +1,247 @@
+{
+  "product_id": "urban_olive_streetwear",
+  "shot_id": "reg03_hero_seawall",
+  "region_id": "shoe_lateral_spezial_gold",
+  "source": "fixtures/reference.webp",
+  "target": "fixtures/hero_original.png",
+  "source_sha256": "903c027e8477b5874b27f76b977b1411bef31fbb95bebb7f2c431d1fa7638168",
+  "target_sha256": "ee47fc2a507290e70aafa50f3a459baa885befa243c75c9aa1f4c5180fbbe615",
+  "source_side": "lateral",
+  "target_side": "lateral",
+  "structure_reviewed": true,
+  "side_reviewed": true,
+  "visibility_reviewed": true,
+  "source_quality_reviewed": true,
+  "anchor_reviewed": true,
+  "review_provenance": "assistant manually inspected native image zoom; user approval of this new result pending",
+  "surface": "local_planar",
+  "occluded": false,
+  "attempt": 1,
+  "source_glyph_polygon": [
+    [
+      237.3223304703363,
+      766.221825406948
+    ],
+    [
+      296.7193000900063,
+      706.824855787278
+    ],
+    [
+      312.27564927611036,
+      722.3812049733821
+    ],
+    [
+      252.87867965644037,
+      781.778174593052
+    ]
+  ],
+  "target_roi": [
+    565,
+    1498,
+    632,
+    1550
+  ],
+  "old_brand_polygon": [
+    [
+      571,
+      1538
+    ],
+    [
+      588,
+      1521
+    ],
+    [
+      594,
+      1515
+    ],
+    [
+      598,
+      1512
+    ],
+    [
+      603,
+      1512
+    ],
+    [
+      604,
+      1519
+    ],
+    [
+      600,
+      1523
+    ],
+    [
+      591,
+      1531
+    ],
+    [
+      577,
+      1545
+    ],
+    [
+      572,
+      1544
+    ],
+    [
+      570,
+      1540
+    ]
+  ],
+  "protected_polygons": [
+    [
+      [
+        583,
+        1550
+      ],
+      [
+        621,
+        1509
+      ],
+      [
+        636,
+        1517
+      ],
+      [
+        600,
+        1554
+      ]
+    ],
+    [
+      [
+        565,
+        1550
+      ],
+      [
+        635,
+        1555
+      ],
+      [
+        635,
+        1570
+      ],
+      [
+        565,
+        1567
+      ]
+    ]
+  ],
+  "max_mask_pixels": 2100,
+  "check_tolerance_px": 1.5,
+  "detail_crop": [
+    500,
+    1455,
+    785,
+    1602
+  ],
+  "proposal_roi": [
+    550,
+    1495,
+    720,
+    1572
+  ],
+  "anchors": [
+    {
+      "id": "stripe1_upper_heel_edge",
+      "source": [
+        342,
+        701
+      ],
+      "target": [
+        621,
+        1510
+      ],
+      "role": "fit",
+      "source_semantic": "stripe1_upper_heel_edge",
+      "target_semantic": "stripe1_upper_heel_edge",
+      "visible": true
+    },
+    {
+      "id": "stripe1_upper_toe_edge",
+      "source": [
+        369,
+        711
+      ],
+      "target": [
+        635,
+        1518
+      ],
+      "role": "fit",
+      "source_semantic": "stripe1_upper_toe_edge",
+      "target_semantic": "stripe1_upper_toe_edge",
+      "visible": true
+    },
+    {
+      "id": "stripe1_lower_heel_edge",
+      "source": [
+        256,
+        790
+      ],
+      "target": [
+        583,
+        1550
+      ],
+      "role": "fit",
+      "source_semantic": "stripe1_lower_heel_edge",
+      "target_semantic": "stripe1_lower_heel_edge",
+      "visible": true
+    },
+    {
+      "id": "stripe1_lower_toe_edge",
+      "source": [
+        290,
+        793
+      ],
+      "target": [
+        600,
+        1552
+      ],
+      "role": "check",
+      "source_semantic": "stripe1_lower_toe_edge",
+      "target_semantic": "stripe1_lower_toe_edge",
+      "visible": true
+    },
+    {
+      "id": "stripe1_heel_edge_mid",
+      "source": [
+        300,
+        745
+      ],
+      "target": [
+        602,
+        1530
+      ],
+      "role": "check",
+      "source_semantic": "stripe1_heel_edge_mid",
+      "target_semantic": "stripe1_heel_edge_mid",
+      "visible": true
+    }
+  ],
+  "matte": {
+    "kind": "gold_warm_guided",
+    "origin": [
+      255,
+      774
+    ],
+    "angle_deg": -45,
+    "bounds": [
+      -7,
+      77,
+      -18,
+      4
+    ],
+    "red_floor": 48,
+    "red_range": 103,
+    "warm_offset": 25,
+    "warm_range": 27,
+    "background_rgb": [
+      42,
+      70,
+      60
+    ],
+    "target_gold_rgb": [
+      178,
+      161,
+      96
+    ]
+  }
+}

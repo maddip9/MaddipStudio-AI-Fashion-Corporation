@@ -1,0 +1,1 @@
+Phase 04-F.4 staging only. Preserve 27 modules, 107 baseline files, AVL 1000, four shots. Extract Phase04B into a fresh directory, retain all six archives, use Phase04C1 approved checkpoint. Verify hashes before commit. Use migration/phase04f-baseline, never overwrite main. Mobile QC pending; no final skill build.

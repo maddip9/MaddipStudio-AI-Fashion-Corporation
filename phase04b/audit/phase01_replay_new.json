@@ -1,0 +1,239 @@
+{
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "test": "AVL schema, count and exact duplicate check",
+      "pass": true,
+      "detail": {
+        "count": 1000,
+        "categories": {
+          "background": 300,
+          "face": 100,
+          "body": 30,
+          "pose": 150,
+          "expression": 80,
+          "lighting": 60,
+          "camera": 50,
+          "photography": 80,
+          "ootd": 100,
+          "flatlay": 50
+        },
+        "duplicate_ids": 0,
+        "duplicate_descriptions": 0
+      }
+    },
+    {
+      "test": "AVL deterministic seed, identity lock, diversity and history exclusion",
+      "pass": true,
+      "detail": {
+        "frames": 4,
+        "unique_ids": 23
+      }
+    },
+    {
+      "test": "AVL exhausted history fails closed",
+      "pass": true,
+      "detail": "selection exhausted; explicit review"
+    },
+    {
+      "test": "archive integrity MaddipStudio_Adaptive_Visual_Library_1.0.zip",
+      "pass": true,
+      "detail": "OK"
+    },
+    {
+      "test": "archive integrity MaddipStudio_PPCE_4_1_Experimental.zip",
+      "pass": true,
+      "detail": "OK"
+    },
+    {
+      "test": "archive integrity MaddipStudio_PPCE_5_0G_Experimental.zip",
+      "pass": true,
+      "detail": "OK"
+    },
+    {
+      "test": "PPCE 4.1 approved Hero replay",
+      "pass": true,
+      "detail": {
+        "approved_hash": "156367ee4591d5f66d634e78929582e6a884e244cf6b0be53bb08548fecce245",
+        "replay_file_identical": true
+      }
+    },
+    {
+      "test": "PPCE 4.1 rejects wrong input",
+      "pass": true,
+      "detail": "Input differs from approved fixtures; geometry must be calibrated before using this module on a new product."
+    },
+    {
+      "test": "PPCE 5.0-G 17-case suite + approved candidate comparison",
+      "pass": true,
+      "detail": {
+        "suite": [
+          {
+            "test": "synthetic similarity",
+            "passed": true,
+            "expected": "PASS"
+          },
+          {
+            "test": "synthetic affine",
+            "passed": true,
+            "expected": "PASS"
+          },
+          {
+            "test": "synthetic projective",
+            "passed": true,
+            "expected": "PASS"
+          },
+          {
+            "test": "real Hero",
+            "passed": true,
+            "expected": "PASS"
+          },
+          {
+            "test": "real Alternative",
+            "passed": true,
+            "expected": "PASS"
+          },
+          {
+            "test": "wrong product/source provenance",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "provenance mismatch"
+          },
+          {
+            "test": "wrong side",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "different product side"
+          },
+          {
+            "test": "occluded brand",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "occluded branding"
+          },
+          {
+            "test": "source quality not verified",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "guided review missing: source_quality_reviewed"
+          },
+          {
+            "test": "product structure not verified",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "guided review missing: structure_reviewed"
+          },
+          {
+            "test": "unconfirmed semantic anchor",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "semantic mismatch"
+          },
+          {
+            "test": "nonplanar fold",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "nonplanar surface: guided review / stop"
+          },
+          {
+            "test": "inconsistent independent check",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "no transform satisfies independent check tolerance"
+          },
+          {
+            "test": "protected overlap",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "mask overlaps protected feature"
+          },
+          {
+            "test": "attempt limit",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "retry limit; return to original"
+          },
+          {
+            "test": "insufficient anchor spread",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "poor anchor coverage / collinear"
+          },
+          {
+            "test": "outside-mask pixel tamper",
+            "passed": true,
+            "expected": "STOP",
+            "actual": "PIXEL LOCK: changed outside prelocked mask"
+          }
+        ],
+        "replay_changed_pixels": {
+          "hero": 719,
+          "alternative": 711
+        }
+      }
+    },
+    {
+      "test": "Test03 replay hero",
+      "pass": true,
+      "detail": "STOP: no transform satisfies independent check tolerance"
+    },
+    {
+      "test": "Test03 replay editorial",
+      "pass": true,
+      "detail": {
+        "changed_pixels": 650,
+        "outside_mask": 0,
+        "protected": 0,
+        "status": "REVIEW_REQUIRED"
+      }
+    },
+    {
+      "test": "Test03 replay alternative",
+      "pass": true,
+      "detail": {
+        "changed_pixels": 551,
+        "outside_mask": 0,
+        "protected": 0,
+        "status": "REVIEW_REQUIRED"
+      }
+    },
+    {
+      "test": "baseline SHA256 unchanged",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "technical_gap_probes": [
+    {
+      "probe": "output collision",
+      "observed": "existing report overwritten",
+      "severity": "high"
+    },
+    {
+      "probe": "malformed JSON",
+      "exit": 1,
+      "traceback": true,
+      "severity": "medium"
+    },
+    {
+      "probe": "missing fields",
+      "exit": 1,
+      "traceback": true,
+      "severity": "medium"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "Pillow": "13.0.0"
+    },
+    "opencv_backend": "native C API (cv2 not installed in test host)"
+  },
+  "paid_api_calls": 0,
+  "gpu_required": false,
+  "visual_approval": "external only"
+}

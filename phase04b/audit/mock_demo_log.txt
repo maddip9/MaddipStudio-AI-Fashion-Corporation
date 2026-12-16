@@ -1,0 +1,52 @@
+MOCK ONLY: 80f0f17058bb458bb72a723c33773102
+hero MOCK APPROVED
+editorial MOCK APPROVED
+alternative MOCK APPROVED
+flatlay MOCK APPROVED
+{
+  "run": "80f0f17058bb458bb72a723c33773102",
+  "mode": "mock",
+  "complete": true,
+  "shots": [
+    {
+      "run": "80f0f17058bb458bb72a723c33773102",
+      "name": "hero",
+      "status": "APPROVED",
+      "cycle": 0,
+      "tries": 1,
+      "current": "9b75dc6ed2d1483aa42f439ca35214d5",
+      "approved": "9b75dc6ed2d1483aa42f439ca35214d5",
+      "scope": null
+    },
+    {
+      "run": "80f0f17058bb458bb72a723c33773102",
+      "name": "editorial",
+      "status": "APPROVED",
+      "cycle": 0,
+      "tries": 1,
+      "current": "bb4fa3280e6c40ccb852e5c8e7db586a",
+      "approved": "bb4fa3280e6c40ccb852e5c8e7db586a",
+      "scope": null
+    },
+    {
+      "run": "80f0f17058bb458bb72a723c33773102",
+      "name": "alternative",
+      "status": "APPROVED",
+      "cycle": 0,
+      "tries": 1,
+      "current": "38de8222c84a45cd94bf76eac4c91e04",
+      "approved": "38de8222c84a45cd94bf76eac4c91e04",
+      "scope": null
+    },
+    {
+      "run": "80f0f17058bb458bb72a723c33773102",
+      "name": "flatlay",
+      "status": "APPROVED",
+      "cycle": 0,
+      "tries": 1,
+      "current": "75764d797c994248873ac530c33eadce",
+      "approved": "75764d797c994248873ac530c33eadce",
+      "scope": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "count": 1000,
+  "categories": {
+    "background": 300,
+    "face": 100,
+    "body": 30,
+    "pose": 150,
+    "expression": 80,
+    "lighting": 60,
+    "camera": 50,
+    "photography": 80,
+    "ootd": 100,
+    "flatlay": 50
+  },
+  "duplicate_ids": 0,
+  "duplicate_descriptions": 0
+}

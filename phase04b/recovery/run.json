@@ -1,0 +1,971 @@
+{
+  "run": "08ede133c2ad4202b7584adcdd327507",
+  "dna": {
+    "product_id": "grey_equestrian_cardigan",
+    "brief": "gen z urban retro editorial knit cardigan cream tote equestrian scarf ivory olive mustard sneakers fashion",
+    "items": [
+      {
+        "id": "cardigan",
+        "name": "Cardigan grey floral",
+        "references": [
+          "cardigan"
+        ],
+        "features": {
+          "color": {
+            "state": "visible",
+            "value": "medium heather grey, burgundy red and pale silver-white decoration",
+            "evidence": [
+              "cardigan"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "silhouette": {
+            "state": "visible",
+            "value": "hip-length relaxed long-sleeve knit cardigan, round neckline",
+            "evidence": [
+              "cardigan"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "construction": {
+            "state": "visible",
+            "value": "grey covered-looking round buttons on wearer left placket, ribbed neckline cuffs and hem, open front",
+            "evidence": [
+              "cardigan"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "texture": {
+            "state": "visible",
+            "value": "fine heather knit, scattered asymmetric ornamental floral decoration: burgundy wearer right shoulder, burgundy wearer left lower sleeve, silvery-white floral/ornamental marks on both front panels",
+            "evidence": [
+              "cardigan"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "branding": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          },
+          "accessories": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          }
+        }
+      },
+      {
+        "id": "tote",
+        "name": "Cream printed tote",
+        "references": [
+          "tote"
+        ],
+        "features": {
+          "color": {
+            "state": "visible",
+            "value": "natural off-white cream; deep navy print",
+            "evidence": [
+              "tote"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "silhouette": {
+            "state": "visible",
+            "value": "large rectangular wide soft tote with two flat fabric handles",
+            "evidence": [
+              "tote"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "construction": {
+            "state": "visible",
+            "value": "top opening, stitched top band and handle attachment, soft bottom gusset visible",
+            "evidence": [
+              "tote"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "texture": {
+            "state": "visible",
+            "value": "natural slightly creased canvas-like fabric",
+            "evidence": [
+              "tote"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "branding": {
+            "state": "visible",
+            "value": "large lowercase navy serif lettering ugh. centered front; smaller monbr at bottom; tiny subline illegible and must not be invented",
+            "evidence": [
+              "tote"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "accessories": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          }
+        }
+      },
+      {
+        "id": "shoes",
+        "name": "Cream laceless low-top sneakers",
+        "references": [
+          "shoes"
+        ],
+        "features": {
+          "color": {
+            "state": "visible",
+            "value": "warm ivory, olive green crossing side stripes and mustard yellow accent stripes, yellow heel midsole band",
+            "evidence": [
+              "shoes"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "silhouette": {
+            "state": "visible",
+            "value": "low retro slim rounded-toe sneakers",
+            "evidence": [
+              "shoes"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "construction": {
+            "state": "visible",
+            "value": "empty metal eyelets, laceless, center tongue panel, textured cream toe bumper, low cream rubber outsole",
+            "evidence": [
+              "shoes"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "texture": {
+            "state": "visible",
+            "value": "smooth cream panels, visible topstitching and textured cream toe bumper",
+            "evidence": [
+              "shoes"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "branding": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          },
+          "accessories": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          }
+        }
+      },
+      {
+        "id": "scarf",
+        "name": "Long narrow equestrian print scarf",
+        "references": [
+          "scarf"
+        ],
+        "features": {
+          "color": {
+            "state": "visible",
+            "value": "white ground, charcoal navy motifs and dark pointed ends, warm orange and teal circular borders",
+            "evidence": [
+              "scarf"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "silhouette": {
+            "state": "visible",
+            "value": "long narrow ribbon scarf pointed tapered ends",
+            "evidence": [
+              "scarf"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "construction": {
+            "state": "visible",
+            "value": "flat narrow strip with pointed ends",
+            "evidence": [
+              "scarf"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "texture": {
+            "state": "visible",
+            "value": "repeating small dark horses in central white band, paired fine dark lines and dark zigzag geometric border, orange teal circular edge details",
+            "evidence": [
+              "scarf"
+            ],
+            "required_in": [
+              "hero",
+              "flatlay"
+            ]
+          },
+          "branding": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          },
+          "accessories": {
+            "state": "unknown",
+            "value": null,
+            "evidence": [],
+            "required_in": []
+          }
+        }
+      }
+    ]
+  },
+  "reference_hashes": {
+    "cardigan": "1cd7bc3f929baa62f6f3fcfd19700a2b29928ad7b781a0bd1314046b3ad4b5d7",
+    "scarf": "dd807692b2d153809d9f02ca7aad9b6ed9bad9fb05d35cf444cc71d88209d740",
+    "shoes": "119864925a0668741165a90bdc9913359bdae8ba0fe192d571e714bbf9435888",
+    "tote": "c6c6aa20dfd3327ea99521ef67b48c1d406ecdc69e7fe68fc112344f3be23c80"
+  },
+  "visual_plan": [
+    {
+      "format": "single vertical 9:16 photograph",
+      "frame": 1,
+      "identity": {
+        "body": {
+          "base": "short torso",
+          "category": "body",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "short torso; fuller natural build",
+          "detail": "fuller natural build",
+          "family": "body",
+          "id": "BD-018",
+          "tags": [
+            "body",
+            "short torso"
+          ]
+        },
+        "face": {
+          "base": "heart-shaped",
+          "category": "face",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "heart-shaped; natural brows and warm lip tint",
+          "detail": "natural brows and warm lip tint",
+          "family": "face",
+          "id": "FC-027",
+          "tags": [
+            "face",
+            "heart-shaped"
+          ]
+        },
+        "ootd": {
+          "base": "urban grunge",
+          "category": "ootd",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "urban grunge; simple sneakers",
+          "detail": "simple sneakers",
+          "family": "ootd",
+          "id": "OT-053",
+          "tags": [
+            "ootd",
+            "urban grunge"
+          ]
+        }
+      },
+      "visuals": {
+        "background": {
+          "base": "geometric set",
+          "category": "background",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "geometric set; graphic architectural lines",
+          "detail": "graphic architectural lines",
+          "family": "studio",
+          "id": "BG-239",
+          "tags": [
+            "studio",
+            "geometric set"
+          ]
+        },
+        "camera": {
+          "base": "moderate low angle",
+          "category": "camera",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "moderate low angle; full body 35mm",
+          "detail": "full body 35mm",
+          "family": "camera",
+          "id": "CM-031",
+          "tags": [
+            "camera",
+            "moderate low angle"
+          ]
+        },
+        "expression": {
+          "base": "editorial deadpan",
+          "category": "expression",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "editorial deadpan; looking slightly downward",
+          "detail": "looking slightly downward",
+          "family": "expression",
+          "id": "EX-070",
+          "tags": [
+            "expression",
+            "editorial deadpan"
+          ]
+        },
+        "lighting": {
+          "base": "bounce flash",
+          "category": "lighting",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "bounce flash; deep controlled shadows",
+          "detail": "deep controlled shadows",
+          "family": "lighting",
+          "id": "LT-052",
+          "tags": [
+            "lighting",
+            "bounce flash"
+          ]
+        },
+        "photography": {
+          "base": "fashion magazine",
+          "category": "photography",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "fashion magazine; restrained color grading",
+          "detail": "restrained color grading",
+          "family": "photography",
+          "id": "PH-059",
+          "tags": [
+            "photography",
+            "fashion magazine"
+          ]
+        },
+        "pose": {
+          "base": "reaching toward shelf",
+          "category": "pose",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "reaching toward shelf; deliberate editorial posture",
+          "detail": "deliberate editorial posture",
+          "family": "pose",
+          "id": "PS-149",
+          "tags": [
+            "pose",
+            "reaching toward shelf"
+          ]
+        }
+      }
+    },
+    {
+      "format": "single vertical 9:16 photograph",
+      "frame": 2,
+      "identity": {
+        "body": {
+          "base": "short torso",
+          "category": "body",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "short torso; fuller natural build",
+          "detail": "fuller natural build",
+          "family": "body",
+          "id": "BD-018",
+          "tags": [
+            "body",
+            "short torso"
+          ]
+        },
+        "face": {
+          "base": "heart-shaped",
+          "category": "face",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "heart-shaped; natural brows and warm lip tint",
+          "detail": "natural brows and warm lip tint",
+          "family": "face",
+          "id": "FC-027",
+          "tags": [
+            "face",
+            "heart-shaped"
+          ]
+        },
+        "ootd": {
+          "base": "urban grunge",
+          "category": "ootd",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "urban grunge; simple sneakers",
+          "detail": "simple sneakers",
+          "family": "ootd",
+          "id": "OT-053",
+          "tags": [
+            "ootd",
+            "urban grunge"
+          ]
+        }
+      },
+      "visuals": {
+        "background": {
+          "base": "apartment landing",
+          "category": "background",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "apartment landing; graphic architectural lines",
+          "detail": "graphic architectural lines",
+          "family": "residential",
+          "id": "BG-204",
+          "tags": [
+            "residential",
+            "apartment landing"
+          ]
+        },
+        "camera": {
+          "base": "eye level",
+          "category": "camera",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "eye level; three quarter front 50mm",
+          "detail": "three quarter front 50mm",
+          "family": "camera",
+          "id": "CM-007",
+          "tags": [
+            "camera",
+            "eye level"
+          ]
+        },
+        "expression": {
+          "base": "confident gaze",
+          "category": "expression",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "confident gaze; looking slightly downward",
+          "detail": "looking slightly downward",
+          "family": "expression",
+          "id": "EX-020",
+          "tags": [
+            "expression",
+            "confident gaze"
+          ]
+        },
+        "lighting": {
+          "base": "hard sunlight",
+          "category": "lighting",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "hard sunlight; deep controlled shadows",
+          "detail": "deep controlled shadows",
+          "family": "lighting",
+          "id": "LT-007",
+          "tags": [
+            "lighting",
+            "hard sunlight"
+          ]
+        },
+        "photography": {
+          "base": "retro fashion",
+          "category": "photography",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "retro fashion; restrained color grading",
+          "detail": "restrained color grading",
+          "family": "photography",
+          "id": "PH-024",
+          "tags": [
+            "photography",
+            "retro fashion"
+          ]
+        },
+        "pose": {
+          "base": "leaning on railing",
+          "category": "pose",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "leaning on railing; deliberate editorial posture",
+          "detail": "deliberate editorial posture",
+          "family": "pose",
+          "id": "PS-024",
+          "tags": [
+            "pose",
+            "leaning on railing"
+          ]
+        }
+      }
+    },
+    {
+      "format": "single vertical 9:16 photograph",
+      "frame": 3,
+      "identity": {
+        "body": {
+          "base": "short torso",
+          "category": "body",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "short torso; fuller natural build",
+          "detail": "fuller natural build",
+          "family": "body",
+          "id": "BD-018",
+          "tags": [
+            "body",
+            "short torso"
+          ]
+        },
+        "face": {
+          "base": "heart-shaped",
+          "category": "face",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "heart-shaped; natural brows and warm lip tint",
+          "detail": "natural brows and warm lip tint",
+          "family": "face",
+          "id": "FC-027",
+          "tags": [
+            "face",
+            "heart-shaped"
+          ]
+        },
+        "ootd": {
+          "base": "urban grunge",
+          "category": "ootd",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "urban grunge; simple sneakers",
+          "detail": "simple sneakers",
+          "family": "ootd",
+          "id": "OT-053",
+          "tags": [
+            "ootd",
+            "urban grunge"
+          ]
+        }
+      },
+      "visuals": {
+        "background": {
+          "base": "glass skybridge",
+          "category": "background",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "glass skybridge; muted neutral surfaces",
+          "detail": "muted neutral surfaces",
+          "family": "architecture",
+          "id": "BG-136",
+          "tags": [
+            "architecture",
+            "glass skybridge"
+          ]
+        },
+        "camera": {
+          "base": "chest level",
+          "category": "camera",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "chest level; full body 50mm",
+          "detail": "full body 50mm",
+          "family": "camera",
+          "id": "CM-022",
+          "tags": [
+            "camera",
+            "chest level"
+          ]
+        },
+        "expression": {
+          "base": "playful grin",
+          "category": "expression",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "playful grin; looking just past lens",
+          "detail": "looking just past lens",
+          "family": "expression",
+          "id": "EX-022",
+          "tags": [
+            "expression",
+            "playful grin"
+          ]
+        },
+        "lighting": {
+          "base": "window side light",
+          "category": "lighting",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "window side light; neutral fill",
+          "detail": "neutral fill",
+          "family": "lighting",
+          "id": "LT-026",
+          "tags": [
+            "lighting",
+            "window side light"
+          ]
+        },
+        "photography": {
+          "base": "urban grunge",
+          "category": "photography",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "urban grunge; restrained color grading",
+          "detail": "restrained color grading",
+          "family": "photography",
+          "id": "PH-034",
+          "tags": [
+            "photography",
+            "urban grunge"
+          ]
+        },
+        "pose": {
+          "base": "walking toward camera",
+          "category": "pose",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "walking toward camera; deliberate editorial posture",
+          "detail": "deliberate editorial posture",
+          "family": "pose",
+          "id": "PS-004",
+          "tags": [
+            "pose",
+            "walking toward camera"
+          ]
+        }
+      }
+    },
+    {
+      "format": "single vertical 9:16 flat lay",
+      "frame": 4,
+      "outfit": "match approved hero exactly",
+      "visuals": {
+        "flatlay": {
+          "base": "cream tile",
+          "category": "flatlay",
+          "constraints": [
+            "top-down 90 degrees",
+            "no person",
+            "match approved outfit"
+          ],
+          "description": "cream tile; asymmetric editorial arrangement",
+          "detail": "asymmetric editorial arrangement",
+          "family": "flatlay",
+          "id": "FL-033",
+          "tags": [
+            "flatlay",
+            "cream tile"
+          ]
+        },
+        "lighting": {
+          "base": "rim light",
+          "category": "lighting",
+          "constraints": [
+            "preserve original garment",
+            "adult model only"
+          ],
+          "description": "rim light; subtle warm bounce",
+          "detail": "subtle warm bounce",
+          "family": "lighting",
+          "id": "LT-058",
+          "tags": [
+            "lighting",
+            "rim light"
+          ]
+        }
+      }
+    }
+  ],
+  "status": "REVIEW_REQUIRED",
+  "hero_candidate": {
+    "status": "REVIEW_REQUIRED",
+    "candidate": "ac65d6a1a6f645e0b625243a1461e568",
+    "width": 936,
+    "height": 1664,
+    "format": "PNG",
+    "sha256": "352583e5c127944f0bf9f7281cd727f53f598df6adf3c53eb3963ee2cddd01d3"
+  },
+  "original_sha256": "264bff9f5ee535b9b3d881ded616bd2ade1927abfb6421d3cb117777aea18e7d",
+  "crop": {
+    "source_dimensions": [
+      941,
+      1672
+    ],
+    "crop_box": [
+      2,
+      4,
+      938,
+      1668
+    ],
+    "result_dimensions": [
+      936,
+      1664
+    ],
+    "resampled": false
+  },
+  "visual_review_notes": {
+    "single_frame": "one full-body shot, no collage",
+    "cardigan": "overall colors, placement of floral decorations and construction close; individual ornamental outlines not exact pixel match",
+    "tote": "ugh. and monbr readable; tiny original subline not verifiable",
+    "shoes": "laceless eyelets, cream, green and yellow retained; micro label unclear",
+    "scarf": "horse pattern and border visible, knot hides some details",
+    "approval": "pending user; no PPCE applied; warm gold planar PPCE not suited to full textile ornament"
+  },
+  "production_state": {
+    "run": "08ede133c2ad4202b7584adcdd327507",
+    "mode": "manual_import",
+    "complete": false,
+    "shots": [
+      {
+        "run": "08ede133c2ad4202b7584adcdd327507",
+        "name": "hero",
+        "status": "APPROVED",
+        "cycle": 0,
+        "tries": 1,
+        "current": "ac65d6a1a6f645e0b625243a1461e568",
+        "approved": "ac65d6a1a6f645e0b625243a1461e568",
+        "scope": null
+      },
+      {
+        "run": "08ede133c2ad4202b7584adcdd327507",
+        "name": "editorial",
+        "status": "APPROVED",
+        "cycle": 0,
+        "tries": 1,
+        "current": "c19962b307cc40488d4cc5f710087bae",
+        "approved": "c19962b307cc40488d4cc5f710087bae",
+        "scope": null
+      },
+      {
+        "run": "08ede133c2ad4202b7584adcdd327507",
+        "name": "alternative",
+        "status": "APPROVED",
+        "cycle": 0,
+        "tries": 1,
+        "current": "c20b923b7309469db1c0e5dd4b65539e",
+        "approved": "c20b923b7309469db1c0e5dd4b65539e",
+        "scope": null
+      },
+      {
+        "run": "08ede133c2ad4202b7584adcdd327507",
+        "name": "flatlay",
+        "status": "REVIEW_REQUIRED",
+        "cycle": 0,
+        "tries": 1,
+        "current": "26e4cd43006f4b849b625208baabcdcc",
+        "approved": null,
+        "scope": null
+      }
+    ]
+  },
+  "hero_visual_approval": "user approved",
+  "editorial_candidate": {
+    "status": "REVIEW_REQUIRED",
+    "candidate": "c19962b307cc40488d4cc5f710087bae",
+    "width": 936,
+    "height": 1664,
+    "format": "PNG",
+    "sha256": "385cc30f689d18167eaa2f500da4f13aa17c6cd375047ca4f06c47dcbc50433b"
+  },
+  "editorial_crop": {
+    "source_dimensions": [
+      941,
+      1672
+    ],
+    "crop_box": [
+      2,
+      4,
+      938,
+      1668
+    ],
+    "result_dimensions": [
+      936,
+      1664
+    ],
+    "resampled": false,
+    "original_sha256": "d5fbe4213c21bdf540e4483c2da2eaa9d9e5c6e90b910cb8f00425074bd4394b"
+  },
+  "editorial_visual_review_notes": {
+    "identity": "visual appearance consistent with approved Hero",
+    "cardigan": "red and silver placement close, individual decorative contours not exact",
+    "tote": "ugh. and monbr readable; micro subline not verifiable",
+    "shoes": "matching cream, olive mustard and empty eyelets",
+    "scarf": "horse print/border visible",
+    "variation": "retro stair landing, direct sunlight, elbow on railing; expression and full body framing remain close to Hero",
+    "PPCE": "not applied; warm-gold planar method not applicable to full textile patterns",
+    "approval": "pending user"
+  },
+  "editorial_visual_approval": "user approved",
+  "alternative_candidate": {
+    "status": "REVIEW_REQUIRED",
+    "candidate": "c20b923b7309469db1c0e5dd4b65539e",
+    "width": 936,
+    "height": 1664,
+    "format": "PNG",
+    "sha256": "8f59869730de849a450e5a5be597634c47f386ef2a62c1948ba9548e9f7d9020"
+  },
+  "alternative_crop": {
+    "source_dimensions": [
+      941,
+      1672
+    ],
+    "crop_box": [
+      2,
+      4,
+      938,
+      1668
+    ],
+    "result_dimensions": [
+      936,
+      1664
+    ],
+    "resampled": false,
+    "original_sha256": "dd1b943f36feec2c42deeabdb8b09e4a9d15cd2c5048db3ebe16edbe88d147af"
+  },
+  "alternative_visual_review_notes": {
+    "identity": "visually consistent; smiling expression varies",
+    "cardigan": "position/color close; decorative outlines approximate",
+    "tote": "ugh. and monbr readable; micro subline unverified",
+    "shoes": "laceless and olive mustard accents, rear shoe partly obscured by leg",
+    "scarf": "horse print/border visible",
+    "variation": "glass skybridge at dusk, walking, candid smile, contrasting cool light",
+    "PPCE": "not applied; no clear suitable target region for guided gold matte",
+    "approval": "pending user"
+  },
+  "alternative_visual_approval": "user approved",
+  "flatlay_candidate": {
+    "status": "REVIEW_REQUIRED",
+    "candidate": "26e4cd43006f4b849b625208baabcdcc",
+    "width": 936,
+    "height": 1664,
+    "format": "PNG",
+    "sha256": "0707312acbe6e7949e600d3b2e91b08e9ef3ab07343f7479230716eb5467b9b8"
+  },
+  "flatlay_crop": {
+    "source_dimensions": [
+      941,
+      1672
+    ],
+    "crop_box": [
+      2,
+      4,
+      938,
+      1668
+    ],
+    "result_dimensions": [
+      936,
+      1664
+    ],
+    "resampled": false,
+    "original_sha256": "d9140190ec35fcc02a2a29931e972f2b3e80f9d8460b2d79e802bf15c9d59361"
+  },
+  "flatlay_visual_review_notes": {
+    "isolation": "one overhead image, no human or apparent watermark; no collage",
+    "cardigan": "color, button front, cuff/hem and ornament positions close; individual ornament contours and exact stitch details approximate",
+    "tote": "ugh. and monbr readable; micro subline unverified",
+    "shoes": "laceless with cream, olive and mustard accents; exact tongue label and paired left/right profile not verified",
+    "scarf": "horse pattern and border legible; micro pattern approximate",
+    "outfit": "approved tank and trousers included",
+    "PPCE": "not applied; no clear suitable gold planar correction",
+    "approval": "pending user"
+  }
+}

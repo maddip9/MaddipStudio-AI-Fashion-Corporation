@@ -1,0 +1,20 @@
+{
+  "module": "PPCE 4.1 Branding Position Correction",
+  "status": "approved_experimental",
+  "approved_by_user": true,
+  "date": "2026-12-16",
+  "case": "Regression Test 02 Urban Olive Streetwear",
+  "skill_final_modified": false,
+  "supersampling": 8,
+  "native_angle_deg": -49.53777250790665,
+  "source_to_target_along_stripe_scale": 0.3610789544683086,
+  "cross_stripe_scale_estimate": 0.5,
+  "total_pixels": 1330176,
+  "changed_vs_original_pixels": 864,
+  "changed_outside_mask": 0,
+  "changed_vs_ppce4_pixels": 384,
+  "replay_pixel_identical": true,
+  "input_specific_calibration": true,
+  "approved_result_sha256": "156367ee4591d5f66d634e78929582e6a884e244cf6b0be53bb08548fecce245",
+  "approved_result_library_id": "libfile_16e83d55b51c81919f1b7decc93459ed"
+}

@@ -1,0 +1,14 @@
+PASS AVL schema, count and exact duplicate check
+PASS AVL deterministic seed, identity lock, diversity and history exclusion
+PASS AVL exhausted history fails closed
+PASS archive integrity MaddipStudio_Adaptive_Visual_Library_1.0.zip
+PASS archive integrity MaddipStudio_PPCE_4_1_Experimental.zip
+PASS archive integrity MaddipStudio_PPCE_5_0G_Experimental.zip
+PASS PPCE 4.1 approved Hero replay
+PASS PPCE 4.1 rejects wrong input
+PASS PPCE 5.0-G 17-case suite + approved candidate comparison
+PASS Test03 replay hero
+PASS Test03 replay editorial
+PASS Test03 replay alternative
+PASS baseline SHA256 unchanged
+13/13 audit groups passed; report: /workspace/scratch/c41ea2ad2d78/phase02_staging/audit/phase01_replay_new.json

@@ -1,0 +1,88 @@
+from pathlib import Path
+import ctypes as C
+import numpy as np
+from PIL import Image, ImageDraw
+from scipy.ndimage import map_coordinates, gaussian_filter, binary_dilation, convolve
+root=Path('.')
+src=np.asarray(Image.open(next(root.rglob('1000896565(1).webp'))).convert('RGB'),dtype=np.float32)
+target=np.asarray(Image.open(next(root.rglob('1000896567.webp'))).convert('RGB'))
+prev=np.asarray(Image.open(next(root.rglob('MaddipStudio_PPCE_3_1.png'))).convert('RGB'))
+# OpenCV native C API, via ctypes (Python cv2 wheel not installed).
+core=C.CDLL('libopencv_core.so.410'); proc=C.CDLL('libopencv_imgproc.so.410')
+core.cvCreateMatHeader.argtypes=[C.c_int,C.c_int,C.c_int]; core.cvCreateMatHeader.restype=C.c_void_p
+core.cvSetData.argtypes=[C.c_void_p,C.c_void_p,C.c_int]; core.cvSetData.restype=None
+core.cvReleaseMat.argtypes=[C.POINTER(C.c_void_p)]; core.cvReleaseMat.restype=None
+proc.cvResize.argtypes=[C.c_void_p,C.c_void_p,C.c_int]; proc.cvResize.restype=None
+def area_resize(a,h,w):
+ a=np.ascontiguousarray(a,np.float32)
+ channels=a.shape[2] if a.ndim==3 else 1
+ b=np.zeros((h,w,channels) if a.ndim==3 else (h,w),np.float32)
+ # CV_32F = 5; channels encoded at bit 3
+ typ=5+((channels-1)<<3)
+ m1=C.c_void_p(core.cvCreateMatHeader(a.shape[0],a.shape[1],typ)); m2=C.c_void_p(core.cvCreateMatHeader(h,w,typ))
+ try:
+  core.cvSetData(m1,C.c_void_p(a.ctypes.data),a.strides[0]);core.cvSetData(m2,C.c_void_p(b.ctypes.data),b.strides[0])
+  proc.cvResize(m1,m2,3) # INTER_AREA
+ finally:
+  core.cvReleaseMat(C.byref(m1));core.cvReleaseMat(C.byref(m2))
+ return b
+
+# Fixed ROI contains old branding and new geometry only.
+x0,y0,x1,y1=498,1355,568,1409
+orig=target[y0:y1,x0:x1].astype(np.float32)
+h,w=orig.shape[:2]
+# Polygon covers old logo, not the stripe, seam, sole or laces.
+pm=Image.new('L',(w,h)); d=ImageDraw.Draw(pm)
+poly=[(506,1389),(541,1374),(543,1371),(553,1370),(555,1375),(555,1382),(549,1387),(516,1400),(509,1400),(506,1397)]
+d.polygon([(x-x0,y-y0) for x,y in poly],fill=255)
+erase=np.array(pm)>0
+# Deterministic harmonic fill of the old lettering. Exact outside erase.
+clean=orig.copy(); clean[erase]=np.median(orig[~erase],axis=0)
+k=np.array([[0,1,0],[1,0,1],[0,1,0]],np.float32)/4
+for i in range(500):
+ for c in range(3):
+  v=convolve(clean[:,:,c],k,mode='nearest');clean[:,:,c][erase]=v[erase]
+# Transfer actual source glyph geometry directly to 8x target layer.
+S=8
+yy,xx=np.mgrid[0:h*S,0:w*S].astype(np.float32)
+xx=(xx+.5)/S+x0-.5;yy=(yy+.5)/S+y0-.5
+# Reference baseline approximately 45 degrees. Destination follows edge of first pink stripe.
+ang=np.deg2rad(-50); ux,uy=np.cos(ang),np.sin(ang); vx,vy=-uy,ux
+scale=.60
+tx,ty=529.9,1401.5
+u=((xx-tx)*ux+(yy-ty)*uy)/scale
+v=((xx-tx)*vx+(yy-ty)*vy)/scale
+sx0,sy0=255.0,774.0
+sx=sx0+(u+v)/np.sqrt(2);sy=sy0+(-u+v)/np.sqrt(2)
+rgb=np.stack([map_coordinates(src[:,:,c],[sy,sx],order=3,mode='nearest') for c in range(3)],axis=-1)
+# Gold foreground matte: luminance + warm-vs-green contrast, not hard hue threshold.
+r,g,b=rgb.transpose(2,0,1)
+a=np.clip((r-48)/103,0,1)
+warm=np.clip((r-g+25)/27,0,1)
+a*=warm
+# Restrict only to native glyph strip; no copied suede or pink stripe.
+a*=np.clip((u+7)/2,0,1)*np.clip((77-u)/2,0,1)*np.clip((v+18)/2,0,1)*np.clip((4-v)/2,0,1)
+a=np.clip((a-.045)/.82,0,1)
+# Tone correction retains opacity contours; original glyph colors approximated by
+# unmixing local background, then matched toward gold under target light.
+bg=np.array([42,70,60],np.float32)
+unmix=np.clip((rgb-(1-a[...,None])*bg)/np.maximum(a[...,None],.18),0,255)
+gold=np.array([178,161,96],np.float32)
+fg=.25*unmix+.75*gold
+# Only one final OpenCV area downsample of premultiplied independent typography.
+layer8=np.dstack([fg*a[...,None],a]).astype(np.float32)
+layer=area_resize(layer8,h,w); alpha=layer[:,:,3]
+out_roi=np.rint(clean*(1-alpha[...,None])+layer[:,:,:3]).clip(0,255).astype(np.uint8)
+out=target.copy();out[y0:y1,x0:x1]=out_roi
+allowed=np.zeros(target.shape[:2],bool);allowed[y0:y1,x0:x1]=erase|(alpha>0)
+changed=np.any(out!=target,axis=2)
+assert not np.any(changed&~allowed)
+print('changed',changed.sum(),'outside mask',np.sum(changed&~allowed),'source dimensions',src.shape,'native alpha bounds',np.where(alpha>.1)[1].min()+x0,np.where(alpha>.1)[1].max()+x0,np.where(alpha>.1)[0].min()+y0,np.where(alpha>.1)[0].max()+y0)
+Image.fromarray(out).save('MaddipStudio_PPCE_4_0.png')
+# Independent native RGBA layer can be inspected.
+rgba=np.dstack([layer[:,:,:3]/np.maximum(alpha[...,None],1e-7),alpha*255]).clip(0,255).astype(np.uint8)
+Image.fromarray(rgba).save('/tmp/ppce4_layer.png')
+box=(500,1350,590,1420)
+for name,im in [('new',out),('original',target),('previous',prev)]:
+ pic=Image.fromarray(im).crop(box)
+ pic.resize((pic.width*10,pic.height*10),Image.Resampling.NEAREST).save('/tmp/ppce4_'+name+'.png')

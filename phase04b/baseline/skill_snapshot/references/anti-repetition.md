@@ -1,0 +1,7 @@
+# Anti-Repetition Engine
+1. Buat fingerprint kandidat: product_id, model_id, wajah, tubuh, rambut/hijab, styling, lokasi spesifik, keluarga lokasi, pose, ekspresi, arah pandang, pencahayaan, framing, sudut, gaya fotografi.
+2. Bandingkan dengan maksimal 5 konsep terakhir yang benar-benar tersedia. Jangan mengarang log. Jika kosong, mulai dengan kandidat yang bukan kombinasi klise kafe + senyum + kaki silang.
+3. Antar produk: tolak kandidat jika kurang dari 4 dari 7 dimensi berubah (wajah/tubuh sebagai satu dimensi, lokasi, pose, ekspresi, cahaya, kamera, gaya fotografi). Utamakan perubahan wajah/tubuh dan keluarga lokasi; jangan ulangi kombinasi pose-ekspresi-kamera yang sama dengan hasil terakhir. Jangan memaksa perubahan yang mengurangi kesetiaan produk.
+4. Dalam seri: kunci model_id, wajah, tubuh dan produk. Untuk tiap foto baru, ubah minimal 3 dari pose, ekspresi, arah pandang, framing, sudut, cahaya; wajib ganti lokasi dan keluarga lokasi setiap foto, termasuk detail dan flat lay; jangan mengulang kafe atau set yang sama. Jangan mengulang pose utama. Detail shot boleh tanpa wajah.
+5. Pilih kandidat yang lolos dengan produk paling terlihat. Jika tidak ada, buat kandidat baru. Gunakan arahan negatif spesifik untuk mencegah pose sebelumnya muncul lagi. Setelah render, periksa perubahan visual nyata, bukan sekadar perubahan kata prompt.
+6. Catat fingerprint singkat setelah hasil diterima, bila konteks mendukung. Untuk lintas sesi, pengguna dapat membawa log; tidak ada database persisten otomatis. Jangan menjanjikan keunikan global.

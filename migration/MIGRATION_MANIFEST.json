@@ -1,0 +1,26 @@
+{
+  "MaddipStudio_Phase04B_Integration.zip": {
+    "sha256": "e17fcbdd891948ede9cbaeb5564bde9f44f2689d21130266b1ed11980496993c",
+    "bytes": 65193052
+  },
+  "MaddipStudio_Phase04C1_Checkpoint.zip": {
+    "sha256": "b51e171d319aa9a4b1d4d1b87b49146a982cae6c235ef35cf69a9632d293b062",
+    "bytes": 9457963
+  },
+  "MaddipStudio_Phase04C_Validation.zip": {
+    "sha256": "1ed5dc49a809c9a9bd8b6a0d5a1f7cc601f23b2199eb78eb5ec4beb819d9a862",
+    "bytes": 5188
+  },
+  "MaddipStudio_Phase04D_Audit.zip": {
+    "sha256": "7ac1f1c7de6a54cd9879e243a66c6516588fb8cd31cf0c9cffd9b4d8f7f48e23",
+    "bytes": 5723
+  },
+  "MaddipStudio_Phase04E_Validation.zip": {
+    "sha256": "b96472c9cfcf9f58d2b9b00fcba77a85e8a5e4cfe3b4ef51e1f898a0bb3e66de",
+    "bytes": 2981
+  },
+  "MaddipStudio_Regression04_Final_Approved.zip": {
+    "sha256": "947a852b3c0faf61fc64a2b33eae52683c1bf0e4cdf03f8038796c0cd2e73d33",
+    "bytes": 9173167
+  }
+}

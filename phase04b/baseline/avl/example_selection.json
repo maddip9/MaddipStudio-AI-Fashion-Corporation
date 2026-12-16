@@ -1,0 +1,498 @@
+[
+  {
+    "frame": 1,
+    "identity": {
+      "face": {
+        "id": "FC-087",
+        "category": "face",
+        "family": "face",
+        "base": "angular oval",
+        "detail": "natural brows and warm lip tint",
+        "description": "angular oval; natural brows and warm lip tint",
+        "tags": [
+          "face",
+          "angular oval"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "body": {
+        "id": "BD-010",
+        "category": "body",
+        "family": "body",
+        "base": "average height",
+        "detail": "soft rounded natural build",
+        "description": "average height; soft rounded natural build",
+        "tags": [
+          "body",
+          "average height"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "ootd": {
+        "id": "OT-004",
+        "category": "ootd",
+        "family": "ootd",
+        "base": "modest streetwear",
+        "detail": "understated jewelry",
+        "description": "modest streetwear; understated jewelry",
+        "tags": [
+          "ootd",
+          "modest streetwear"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "visuals": {
+      "background": {
+        "id": "BG-291",
+        "category": "background",
+        "family": "waterfront",
+        "base": "seawall",
+        "detail": "muted neutral surfaces",
+        "description": "seawall; muted neutral surfaces",
+        "tags": [
+          "waterfront",
+          "seawall"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "pose": {
+        "id": "PS-044",
+        "category": "pose",
+        "family": "pose",
+        "base": "sitting on stool",
+        "detail": "deliberate editorial posture",
+        "description": "sitting on stool; deliberate editorial posture",
+        "tags": [
+          "pose",
+          "sitting on stool"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "expression": {
+        "id": "EX-066",
+        "category": "expression",
+        "family": "expression",
+        "base": "editorial deadpan",
+        "detail": "looking into lens",
+        "description": "editorial deadpan; looking into lens",
+        "tags": [
+          "expression",
+          "editorial deadpan"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "lighting": {
+        "id": "LT-044",
+        "category": "lighting",
+        "family": "lighting",
+        "base": "golden hour",
+        "detail": "cool background separation",
+        "description": "golden hour; cool background separation",
+        "tags": [
+          "lighting",
+          "golden hour"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "camera": {
+        "id": "CM-036",
+        "category": "camera",
+        "family": "camera",
+        "base": "moderate low angle",
+        "detail": "medium 85mm",
+        "description": "moderate low angle; medium 85mm",
+        "tags": [
+          "camera",
+          "moderate low angle"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "photography": {
+        "id": "PH-005",
+        "category": "photography",
+        "family": "photography",
+        "base": "street editorial",
+        "detail": "clean realistic detail",
+        "description": "street editorial; clean realistic detail",
+        "tags": [
+          "photography",
+          "street editorial"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "format": "single vertical 9:16 photograph"
+  },
+  {
+    "frame": 2,
+    "identity": {
+      "face": {
+        "id": "FC-087",
+        "category": "face",
+        "family": "face",
+        "base": "angular oval",
+        "detail": "natural brows and warm lip tint",
+        "description": "angular oval; natural brows and warm lip tint",
+        "tags": [
+          "face",
+          "angular oval"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "body": {
+        "id": "BD-010",
+        "category": "body",
+        "family": "body",
+        "base": "average height",
+        "detail": "soft rounded natural build",
+        "description": "average height; soft rounded natural build",
+        "tags": [
+          "body",
+          "average height"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "ootd": {
+        "id": "OT-004",
+        "category": "ootd",
+        "family": "ootd",
+        "base": "modest streetwear",
+        "detail": "understated jewelry",
+        "description": "modest streetwear; understated jewelry",
+        "tags": [
+          "ootd",
+          "modest streetwear"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "visuals": {
+      "background": {
+        "id": "BG-120",
+        "category": "background",
+        "family": "culture",
+        "base": "theater lobby",
+        "detail": "polished reflective details",
+        "description": "theater lobby; polished reflective details",
+        "tags": [
+          "culture",
+          "theater lobby"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "pose": {
+        "id": "PS-039",
+        "category": "pose",
+        "family": "pose",
+        "base": "sitting on bench",
+        "detail": "deliberate editorial posture",
+        "description": "sitting on bench; deliberate editorial posture",
+        "tags": [
+          "pose",
+          "sitting on bench"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "expression": {
+        "id": "EX-008",
+        "category": "expression",
+        "family": "expression",
+        "base": "subtle smirk",
+        "detail": "looking left",
+        "description": "subtle smirk; looking left",
+        "tags": [
+          "expression",
+          "subtle smirk"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "lighting": {
+        "id": "LT-053",
+        "category": "lighting",
+        "family": "lighting",
+        "base": "bounce flash",
+        "detail": "subtle warm bounce",
+        "description": "bounce flash; subtle warm bounce",
+        "tags": [
+          "lighting",
+          "bounce flash"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "camera": {
+        "id": "CM-030",
+        "category": "camera",
+        "family": "camera",
+        "base": "chest level",
+        "detail": "tight upper outfit 85mm",
+        "description": "chest level; tight upper outfit 85mm",
+        "tags": [
+          "camera",
+          "chest level"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "photography": {
+        "id": "PH-030",
+        "category": "photography",
+        "family": "photography",
+        "base": "luxury editorial",
+        "detail": "clean realistic detail",
+        "description": "luxury editorial; clean realistic detail",
+        "tags": [
+          "photography",
+          "luxury editorial"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "format": "single vertical 9:16 photograph"
+  },
+  {
+    "frame": 3,
+    "identity": {
+      "face": {
+        "id": "FC-087",
+        "category": "face",
+        "family": "face",
+        "base": "angular oval",
+        "detail": "natural brows and warm lip tint",
+        "description": "angular oval; natural brows and warm lip tint",
+        "tags": [
+          "face",
+          "angular oval"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "body": {
+        "id": "BD-010",
+        "category": "body",
+        "family": "body",
+        "base": "average height",
+        "detail": "soft rounded natural build",
+        "description": "average height; soft rounded natural build",
+        "tags": [
+          "body",
+          "average height"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "ootd": {
+        "id": "OT-004",
+        "category": "ootd",
+        "family": "ootd",
+        "base": "modest streetwear",
+        "detail": "understated jewelry",
+        "description": "modest streetwear; understated jewelry",
+        "tags": [
+          "ootd",
+          "modest streetwear"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "visuals": {
+      "background": {
+        "id": "BG-240",
+        "category": "background",
+        "family": "studio",
+        "base": "geometric set",
+        "detail": "polished reflective details",
+        "description": "geometric set; polished reflective details",
+        "tags": [
+          "studio",
+          "geometric set"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "pose": {
+        "id": "PS-089",
+        "category": "pose",
+        "family": "pose",
+        "base": "stepping onto curb",
+        "detail": "deliberate editorial posture",
+        "description": "stepping onto curb; deliberate editorial posture",
+        "tags": [
+          "pose",
+          "stepping onto curb"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "expression": {
+        "id": "EX-055",
+        "category": "expression",
+        "family": "expression",
+        "base": "raised eyebrow",
+        "detail": "looking slightly downward",
+        "description": "raised eyebrow; looking slightly downward",
+        "tags": [
+          "expression",
+          "raised eyebrow"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "lighting": {
+        "id": "LT-017",
+        "category": "lighting",
+        "family": "lighting",
+        "base": "fluorescent overhead",
+        "detail": "deep controlled shadows",
+        "description": "fluorescent overhead; deep controlled shadows",
+        "tags": [
+          "lighting",
+          "fluorescent overhead"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "camera": {
+        "id": "CM-018",
+        "category": "camera",
+        "family": "camera",
+        "base": "waist level",
+        "detail": "three quarter front 35mm",
+        "description": "waist level; three quarter front 35mm",
+        "tags": [
+          "camera",
+          "waist level"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      },
+      "photography": {
+        "id": "PH-059",
+        "category": "photography",
+        "family": "photography",
+        "base": "fashion magazine",
+        "detail": "restrained color grading",
+        "description": "fashion magazine; restrained color grading",
+        "tags": [
+          "photography",
+          "fashion magazine"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "format": "single vertical 9:16 photograph"
+  },
+  {
+    "frame": 4,
+    "visuals": {
+      "flatlay": {
+        "id": "FL-043",
+        "category": "flatlay",
+        "family": "flatlay",
+        "base": "matte black board",
+        "detail": "asymmetric editorial arrangement",
+        "description": "matte black board; asymmetric editorial arrangement",
+        "tags": [
+          "flatlay",
+          "matte black board"
+        ],
+        "constraints": [
+          "top-down 90 degrees",
+          "no person",
+          "match approved outfit"
+        ]
+      },
+      "lighting": {
+        "id": "LT-037",
+        "category": "lighting",
+        "family": "lighting",
+        "base": "overcast",
+        "detail": "deep controlled shadows",
+        "description": "overcast; deep controlled shadows",
+        "tags": [
+          "lighting",
+          "overcast"
+        ],
+        "constraints": [
+          "preserve original garment",
+          "adult model only"
+        ]
+      }
+    },
+    "format": "single vertical 9:16 flat lay",
+    "outfit": "match approved hero exactly"
+  }
+]

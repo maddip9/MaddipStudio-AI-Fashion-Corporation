@@ -1,0 +1,7 @@
+# MaddipStudio Phase 02 — private experimental Codex staging
+- Never use active V2.1's 5-photo rule. It is an archived snapshot only. Contract: exactly 4 individual photos in order Hero, Creative Editorial, Alternative Composition, Flat Lay. 3 consistent adult model photos, 1 top-down human-free flat lay. Exact vertical 9:16, no collage/grid/watermark. Different concepts, poses, expressions, lighting and camera; original product references override creative choices.
+- Do not build/install/edit final skill, upload personal product images, publish/push, execute paid/live APIs or generate new fashion images. GPU/Colab optional, not needed here.
+- Verify `BASELINE_SHA256.json` before and after every development phase. Baseline is immutable; use new source modules outside baseline. Preserve the 27-module inventory and archived workflows, including PPCE 4.1 fallback, 5.0-G and other historical records.
+- Run `python tests/test_core.py` and `python tests/run_phase01.py` offline. Demo `python demo.py --workspace /path/to/new-private-directory` only uses synthetic placeholders. Do not treat mock approval as visual verification.
+- Manual import mode accepts exactly one PNG 9:16 per stage; require explicit visual and Product DNA QC from operator. Never fabricate user approval. PPCE only for guided, hash-bound, localized correction; no automatic recognition of logos or identity; stop on uncertainty.
+- Do not proceed to Phase 03 real holdout without user approval. No remote Codex/GitHub changes are authorized.

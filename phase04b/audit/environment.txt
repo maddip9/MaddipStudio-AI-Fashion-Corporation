@@ -1,0 +1,8 @@
+Observed CPU runtime (not a portable lockfile):
+Python 3.12.16
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0
+Native OpenCV 4.10 C API: libopencv_core.so.410, libopencv_imgproc.so.410
+Python cv2 unavailable; baseline cv2 path untested.
+No package download, no API, no GPU.

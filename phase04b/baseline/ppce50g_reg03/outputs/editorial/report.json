@@ -1,0 +1,110 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "technical_gate": "PASS",
+  "visual_user_approval": false,
+  "product_id": "urban_olive_streetwear",
+  "shot_id": "reg03_editorial_letterpress",
+  "source_sha256": "903c027e8477b5874b27f76b977b1411bef31fbb95bebb7f2c431d1fa7638168",
+  "target_sha256": "c238b67516d3a5b0cc13267f3cde413db798ff7258d6329f2dc79c9127588381",
+  "output_sha256": "a2942e9a4fa70188c4196bf0af41ada5c384782a080901020db7e94a97a592a5",
+  "frozen_mask_sha256": "888a4c5dbb51d62503f4b60a60deb19430e3f463f4a1d63ed0c033b5a53644a7",
+  "protected_mask_sha256": "60de8817ed431369ea6c4339b4dbbce7d4bf2f51bbe31017858f3a7db1999da2",
+  "old_mask_sha256": "1f661989fbe3083923b1d0b778f5647c204e460c43cd7cb6040ac6589b84c994",
+  "destination_mask_sha256": "5711830962d5986def19e03f7addee78859c0dd489f2d098d07e46bc478ef904",
+  "geometry_model": "affine",
+  "matrix": [
+    [
+      0.42874655225252856,
+      -0.0576156910818289,
+      340.7572785779974
+    ],
+    [
+      0.071406680968437,
+      0.5072019613852272,
+      1125.0303401777505
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "candidate_checks": [
+    {
+      "model": "similarity",
+      "fit_max_px": 1.019388282444846,
+      "check_median_px": 1.2696757989634235,
+      "check_max_px": 1.8378688634802873,
+      "accepted": false
+    },
+    {
+      "model": "affine",
+      "fit_max_px": 4.687428401686771e-13,
+      "check_median_px": 0.5773520002353294,
+      "check_max_px": 0.5976075186400288,
+      "accepted": true
+    }
+  ],
+  "proposals": [
+    {
+      "id": "color-2",
+      "bbox": [
+        406,
+        1504,
+        458,
+        1549
+      ],
+      "pixel_count": 787,
+      "semantic": "unverified"
+    },
+    {
+      "id": "color-3",
+      "bbox": [
+        434,
+        1518,
+        479,
+        1557
+      ],
+      "pixel_count": 661,
+      "semantic": "unverified"
+    },
+    {
+      "id": "color-4",
+      "bbox": [
+        456,
+        1531,
+        501,
+        1566
+      ],
+      "pixel_count": 604,
+      "semantic": "unverified"
+    },
+    {
+      "id": "color-1",
+      "bbox": [
+        390,
+        1491,
+        399,
+        1506
+      ],
+      "pixel_count": 82,
+      "semantic": "unverified"
+    }
+  ],
+  "anchor_provenance": "manual guided visual measurements; no automated semantic verification",
+  "mask_pixels": 756,
+  "changed_pixels": 650,
+  "changed_outside_mask": 0,
+  "changed_protected": 0,
+  "total_pixels": 1573352,
+  "native_source_glyph_signal": 558,
+  "supersampling": 8,
+  "downsampler": "OpenCV INTER_AREA via native C API",
+  "cpu_runtime_seconds": 1.185,
+  "limitations": [
+    "guided warm gold matte only",
+    "local planar case",
+    "no auto approval",
+    "readability, texture and exact logo shape require visual QC"
+  ]
+}

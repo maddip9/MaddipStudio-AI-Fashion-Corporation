@@ -1,0 +1,99 @@
+[
+  {
+    "test": "synthetic similarity",
+    "passed": true,
+    "expected": "PASS"
+  },
+  {
+    "test": "synthetic affine",
+    "passed": true,
+    "expected": "PASS"
+  },
+  {
+    "test": "synthetic projective",
+    "passed": true,
+    "expected": "PASS"
+  },
+  {
+    "test": "real Hero",
+    "passed": true,
+    "expected": "PASS"
+  },
+  {
+    "test": "real Alternative",
+    "passed": true,
+    "expected": "PASS"
+  },
+  {
+    "test": "wrong product/source provenance",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "provenance mismatch"
+  },
+  {
+    "test": "wrong side",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "different product side"
+  },
+  {
+    "test": "occluded brand",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "occluded branding"
+  },
+  {
+    "test": "source quality not verified",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "guided review missing: source_quality_reviewed"
+  },
+  {
+    "test": "product structure not verified",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "guided review missing: structure_reviewed"
+  },
+  {
+    "test": "unconfirmed semantic anchor",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "semantic mismatch"
+  },
+  {
+    "test": "nonplanar fold",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "nonplanar surface: guided review / stop"
+  },
+  {
+    "test": "inconsistent independent check",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "no transform satisfies independent check tolerance"
+  },
+  {
+    "test": "protected overlap",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "mask overlaps protected feature"
+  },
+  {
+    "test": "attempt limit",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "retry limit; return to original"
+  },
+  {
+    "test": "insufficient anchor spread",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "poor anchor coverage / collinear"
+  },
+  {
+    "test": "outside-mask pixel tamper",
+    "passed": true,
+    "expected": "STOP",
+    "actual": "PIXEL LOCK: changed outside prelocked mask"
+  }
+]

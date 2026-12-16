@@ -1,0 +1,47 @@
+test_01_baseline_lock (__main__.Core.test_01_baseline_lock) ... ok
+test_02_schema_unknown (__main__.Core.test_02_schema_unknown) ... ok
+test_03_schema_missing (__main__.Core.test_03_schema_missing) ... ok
+test_04_reference_cross_binding (__main__.Core.test_04_reference_cross_binding) ... ok
+test_05_no_fifth (__main__.Core.test_05_no_fifth) ... ok
+test_06_order (__main__.Core.test_06_order) ... ok
+test_07_review_required (__main__.Core.test_07_review_required) ... ok
+test_08_full_workflow (__main__.Core.test_08_full_workflow) ... ok
+test_09_missing_check (__main__.Core.test_09_missing_check) ... ok
+test_10_reject_visual_then_stop (__main__.Core.test_10_reject_visual_then_stop) ... ok
+test_11_required_feature_hidden (__main__.Core.test_11_required_feature_hidden) ... ok
+test_12_unknown_invention_rejected (__main__.Core.test_12_unknown_invention_rejected) ... ok
+test_13_stale_review (__main__.Core.test_13_stale_review) ... ok
+test_14_mock_not_real (__main__.Core.test_14_mock_not_real) ... ok
+test_15_manual_exact_ratio (__main__.Core.test_15_manual_exact_ratio) ... ok
+test_16_reject_corruption (__main__.Core.test_16_reject_corruption) ... ok
+test_17_context_reset (__main__.Core.test_17_context_reset) ... ok
+test_18_history_persistence (__main__.Core.test_18_history_persistence) ... ok
+test_19_revision_preserve (__main__.Core.test_19_revision_preserve) ... ok
+test_20_rollback (__main__.Core.test_20_rollback) ... ok
+test_21_flatlay_no_pose (__main__.Core.test_21_flatlay_no_pose) ... ok
+test_22_reference_tamper (__main__.Core.test_22_reference_tamper) ... ok
+test_23_export_no_clobber (__main__.Core.test_23_export_no_clobber) ... ok
+test_24_duplicate_frame (__main__.Core.test_24_duplicate_frame) ... ok
+test_25_revision_scope_qc (__main__.Core.test_25_revision_scope_qc) ... ok
+test_26_distinct_visuals (__main__.Core.test_26_distinct_visuals) ... ok
+test_27_revision_limit (__main__.Core.test_27_revision_limit) ... ok
+test_39_ppce_bound_to_production (__main__.Core.test_39_ppce_bound_to_production) ... ok
+test_40_multiframe_rejected (__main__.Core.test_40_multiframe_rejected) ... ok
+test_41_recent_background_families (__main__.Core.test_41_recent_background_families) ... ok
+test_42_ppce_failure_consumes_attempt (__main__.Core.test_42_ppce_failure_consumes_attempt) ... ok
+test_28_malformed (__main__.PPCE.test_28_malformed) ... ok
+test_29_empty (__main__.PPCE.test_29_empty) ... ok
+test_30_traversal (__main__.PPCE.test_30_traversal) ... ok
+test_31_symlink (__main__.PPCE.test_31_symlink) ... ok
+test_32_wrong_hash (__main__.PPCE.test_32_wrong_hash) ... ok
+test_33_bad_roi (__main__.PPCE.test_33_bad_roi) ... ok
+test_34_real_replay_no_clobber_retry (__main__.PPCE.test_34_real_replay_no_clobber_retry) ... ok
+test_35_reg03_hero_stop (__main__.PPCE.test_35_reg03_hero_stop) ... ok
+test_36_reg03_editorial_replay (__main__.PPCE.test_36_reg03_editorial_replay) ... ok
+test_37_nonfinite (__main__.PPCE.test_37_nonfinite) ... ok
+test_38_label (__main__.PPCE.test_38_label) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 10.663s
+
+OK

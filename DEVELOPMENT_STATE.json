@@ -1,0 +1,52 @@
+{
+  "project": "MaddipStudio AI Fashion Director V3.0",
+  "phase": "04-F.4",
+  "repository": "maddip9/MaddipStudio-AI-Fashion-Corporation",
+  "branch": "migration/phase04f-baseline",
+  "status": "validated_local_staging",
+  "source_bundle": {
+    "name": "MaddipStudio_Phase04F_Migration.zip",
+    "parts": 3,
+    "bytes": 83840549,
+    "sha256": "10c63d9964fd5b02aff515ee105c21a3c02f79aa7ad1ec84371a6d84a70c7f70",
+    "sha256_matches_supplied_value": true,
+    "zip_crc": "passed",
+    "package_manifest": "migration/MIGRATION_MANIFEST.json",
+    "packages_verified": 6
+  },
+  "baseline": {
+    "root": "phase04b/baseline",
+    "manifest": "phase04b/BASELINE_SHA256.json",
+    "files_verified": 107,
+    "module_inventory": "phase04b/audit/module_inventory.json",
+    "module_ids": 27,
+    "adaptive_visual_library": "phase04b/baseline/avl/library.json",
+    "adaptive_visual_library_entries": 1000,
+    "preserved": ["PPCE 4.1", "PPCE 5.0-G", "Core Engine", "Smart Click Native", "Strict QC", "Phase 01–04-E evidence and checkpoints"]
+  },
+  "approved_checkpoint": {
+    "archive": "migration/packages/MaddipStudio_Phase04C1_Checkpoint.zip",
+    "database": "production.sqlite",
+    "run": "08ede133c2ad4202b7584adcdd327507",
+    "mode": "manual_import",
+    "approved_shots": ["hero", "editorial", "alternative", "flatlay"],
+    "sqlite_integrity_check": "ok",
+    "verified_export_images": 4
+  },
+  "validation": {
+    "core_and_http_tests_passed": 50,
+    "core_and_http_tests_failed": 0,
+    "checkpoint_http_status": 200,
+    "phase_01_replay": "historical evidence retained",
+    "mobile_visual_qc": "pending",
+    "new_visual_qc": "not performed",
+    "paid_api_used": false,
+    "gpu_t4_used": false,
+    "final_skill_changed": false
+  },
+  "cross_account_handover": {
+    "local_preflight": "passed",
+    "second_account": "pending_owner_approved_private_access",
+    "test": "pending"
+  }
+}
